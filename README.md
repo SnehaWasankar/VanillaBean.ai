@@ -15,7 +15,7 @@ A Chrome extension that provides ChatGPT-powered assistance for job applications
 1. Open Chrome and go to `chrome://extensions/`
 2. Enable "Developer mode" in the top right corner
 3. Click "Load unpacked"
-4. Select this folder (`/Users/agodghate/sg/pre_fill`)
+4. Select this folder (`/Users/sneha/VanillaBean`)
 
 ## Usage
 
